@@ -117,12 +117,12 @@ export default function HeroSection({ handleResumeDownload }) {
               >
                 INITIATE_CONTACT()
               </button>
-              <button
+              {/* <button
                 onClick={handleResumeDownload}
                 className="bg-backGround hover:bg-blackish hover:text-white text-secondary border-solid border border-secondary/50 px-[10px] py-[10px] sm:py-[15px] sm:px-[20px] w-full sm:w-fit"
               >
                 DL_RESUME.PDF
-              </button>
+              </button> */}
             </div>
           </div>
         </div>

@@ -41,18 +41,18 @@ export const experiences = [
       "Worked on a hotel management system including inventory interfaces and CSV-based data migration tools",
     ],
   },
-  {
-    id: "pephub",
-    title: "Software Development Engineer - PepHub Consultancy",
-    duration: "Feb - Sep, 2026",
-    present: false,
-    className: "lg:w-[80vw]",
-    points: [
-      "Developed a community-driven platform that enables users to create groups, organize events, manage participation, and coordinate activities through a centralized workflow",
-      "Developed scalable REST APIs, JWT-based authentication, database models using Prisma ORM, and business workflows supporting e-commerce operations and customer account management",
-      "Implemented performance optimizations, including virtualization and reusable UI patterns, to improve rendering efficiency and user experience when handling large datasets",
-    ],
-  },
+  // {
+  //   id: "pephub",
+  //   title: "Software Development Engineer - PepHub Consultancy",
+  //   duration: "Feb - Sep, 2026",
+  //   present: false,
+  //   className: "lg:w-[80vw]",
+  //   points: [
+  //     "Developed a community-driven platform that enables users to create groups, organize events, manage participation, and coordinate activities through a centralized workflow",
+  //     "Developed scalable REST APIs, JWT-based authentication, database models using Prisma ORM, and business workflows supporting e-commerce operations and customer account management",
+  //     "Implemented performance optimizations, including virtualization and reusable UI patterns, to improve rendering efficiency and user experience when handling large datasets",
+  //   ],
+  // },
 ];
 
 // Buckets experiences by `group` so entries sharing a group render inside a
