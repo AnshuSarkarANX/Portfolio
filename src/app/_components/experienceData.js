@@ -22,7 +22,7 @@ export const experiences = [
     duration: "Oct - Nov, 2024",
     present: false,
     points: [
-      "Built a Doctor’s Appointment oooo Booking app with an intuitive, user-friendly UI.",
+      "Built a Doctor’s Appointment Booking app with an intuitive, user-friendly UI.",
       "Implemented full CRUD functionality for appointments using REST APIs.",
       "Enhanced user experience with a responsive and seamless interface.",
     ],
